@@ -7,7 +7,9 @@ In my case, I simply bought a USB to RS485 adapter and connected the two lines A
 However, this does not work without interference if the Wifi module and USB are connected at the same time. I therefore do not recommend this connection, as Modbus TCP also works with the Wifi module.
 
 ![](https://www.loxforum.com/filedata/fetch?photoid=409803&type=thumb)
+[Open image](https://www.loxforum.com/filedata/fetch?photoid=409803)
 ![](https://www.loxforum.com/filedata/fetch?photoid=409804&type=thumb)
+[Open image](https://www.loxforum.com/filedata/fetch?photoid=409804)
 
 ## One way to access the data without the Wifi module is also Modbus RTU, but then directly in the system.
 
@@ -18,12 +20,15 @@ I'm not sure if all Ovum WPs have the same controllers, but the labelling on the
 Attention: Opening the WP is certainly only something for professionals and should only be carried out by trained personnel. In my case, the WP was open during the installation by the electrician and I was able to take the photos. As I have the Wifi module, I didn't need to open it.
 
 ![](https://www.loxforum.com/filedata/fetch?photoid=409806&type=thumb)
+[Open image](https://www.loxforum.com/filedata/fetch?photoid=409806)
 ![](https://www.loxforum.com/filedata/fetch?photoid=409807&type=thumb)
+[Open image](https://www.loxforum.com/filedata/fetch?photoid=409807)
 
 ## Now the Modbus RTU settings. 
 These can be read off directly in your own system if you have the specialist PIN. However, I assume that most systems are delivered with the same settings.
 
 ![](https://www.loxforum.com/filedata/fetch?photoid=409809&type=thumb)
+[Open image](https://www.loxforum.com/filedata/fetch?photoid=409809)
 
 ## Interface via Modbus TCP
 
@@ -40,5 +45,5 @@ Modbus TCP setting:
 _<IP address of the EPoCA EVlink module> Port 502_
 
 ![](https://www.loxforum.com/filedata/fetch?photoid=409811&type=thumb)
-
+[Open image](https://www.loxforum.com/filedata/fetch?photoid=409811)
 
